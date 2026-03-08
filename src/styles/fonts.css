@@ -1,0 +1,41 @@
+@font-face {
+  font-family: "CustomFont";
+  src: url("/fonts/font.TTF") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SeoulNamsanEB";
+  src: url("/fonts/SEOULNAMSANM.TTF") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("/fonts/PretendardJP-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Ghanachocolate";
+  src: url("/fonts/Ghanachocolate.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GangwonEdu";
+  src: url("/fonts/GangwonEduLight.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "GangwonEduBold";
+  src: url("/fonts/GangwonEduBold.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}

@@ -1,0 +1,367 @@
+.sentence-container {
+  position: relative;
+  line-height: 1.65rem;
+  display: flex;
+  flex-wrap: wrap;
+  overflow: visible;
+}
+
+.word-container {
+  position: relative;
+  padding: 15px 4px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 42px;
+  overflow: visible;
+}
+
+.word-container.drag-over {
+  background-color: rgba(59, 130, 246, 0.1);
+  transform: scale(1.05);
+}
+
+.grammar-label {
+  position: absolute;
+  bottom: 6px;
+  transition: all 0.2s ease;
+  z-index: 10;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  background-color: #3b82f6;
+  color: white;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.grammar-point-label {
+  position: absolute;
+  top: -10px;
+  transition: all 0.2s ease;
+  z-index: 10;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  background-color: #10b981;
+  color: white;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.synonym-label {
+  position: absolute;
+  top: -34px;
+  transition: all 0.2s ease;
+  z-index: 10;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  background-color: #8b5cf6;
+  color: white;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.synonym-label:hover {
+  background-color: #ef4444;
+  transform: scale(1.1);
+}
+
+.translation-label {
+  position: absolute;
+  bottom: -12px;
+  transition: all 0.2s ease;
+  z-index: 10;
+  cursor: pointer;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  background-color: #8b5cf6;
+  color: white;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.grammar-label:hover,
+.grammar-point-label:hover,
+.translation-label:hover {
+  background-color: #ef4444 !important;
+  transform: scale(1.1);
+}
+
+.word-text {
+  margin-bottom: 10px;
+  overflow: visible;
+  line-height: 1.4;
+  user-select: none;
+  cursor: default;
+}
+
+.word-text[data-selected="true"] {
+  outline: 2px solid #60a5fa;
+  outline-offset: 1px;
+  border-radius: 3px;
+}
+
+@media print {
+  .word-text[data-selected="true"] {
+    outline: none;
+  }
+}
+
+.draggable {
+  cursor: move;
+  user-select: none;
+  padding: 2px 8px;
+  margin: 0 4px;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.draggable:hover {
+  transform: scale(1.05);
+}
+
+.draggable.grammar {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.draggable.grammar-point {
+  background-color: #10b981;
+  color: white;
+}
+
+.draggable.translation {
+  background-color: #8b5cf6;
+  color: white;
+}
+
+/* 선택된 번역(한글) 강조 표시 */
+.draggable.translation.selected {
+  outline: 2px solid #fbbf24;
+  outline-offset: 2px;
+}
+
+.color-picker-popover {
+  position: absolute;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.color-option {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  margin: 2px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+}
+
+.color-picker-section {
+  margin-bottom: 8px;
+}
+
+.color-picker-section-title {
+  font-size: 0.75rem;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.color-options {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.style-option {
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: 1px solid #ddd;
+  margin: 2px;
+  font-size: 0.875rem;
+  transition: all 0.2s ease;
+}
+
+.style-option:hover {
+  background-color: #f3f4f6;
+}
+
+.style-option.active {
+  background-color: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+.style-option.bold {
+  font-weight: bold;
+}
+
+.style-option.italic {
+  font-style: italic;
+}
+
+.style-option.underline {
+  text-decoration: underline;
+}
+
+.grammar-formula-dropdown {
+  position: fixed;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  padding: 8px;
+  z-index: 1000;
+  max-height: 400px;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+}
+
+.context-menu-dropdown {
+  position: fixed;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  padding: 8px;
+  z-index: 1000;
+  max-height: 400px;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+}
+
+.context-menu-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.context-menu-tabs .tab {
+  padding: 4px 12px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.2s ease;
+}
+
+.context-menu-tabs .tab.active {
+  background-color: #e5e7eb;
+}
+
+.context-menu-search {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.875rem;
+}
+
+.context-menu-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.context-menu-item {
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.875rem;
+}
+
+.context-menu-item:hover {
+  background-color: #f3f4f6;
+}
+
+.context-menu-item.vocabulary {
+  border-bottom: 1px solid #eee;
+}
+
+.context-menu-item.vocabulary .words {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.context-menu-item.vocabulary .meaning {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.context-menu-loading {
+  padding: 12px;
+  text-align: center;
+  color: #666;
+}
+
+.context-menu-error {
+  padding: 12px;
+  text-align: center;
+  color: #ef4444;
+  font-size: 0.875rem;
+}
+
+.context-menu-empty {
+  padding: 12px;
+  text-align: center;
+  color: #666;
+  font-style: italic;
+}
+
+.context-menu-drag-handle {
+  cursor: move;
+  background-color: #f5f5f5;
+  border-radius: 4px 4px 0 0;
+  padding: 4px 8px;
+  margin: -8px -8px 8px -8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+
+.context-menu-drag-handle:hover {
+  background-color: #e9e9e9;
+}
+
+.drag-handle-icon {
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.drag-handle-text {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.main-content {
+  width: 80%;
+}
+
+.logic-flow-print-text {
+  display: none;
+}
+
+.logic-flow-editor:empty:before {
+  content: attr(data-placeholder);
+  color: #aaa;
+  pointer-events: none;
+}
+
+@media print {
+  .sticky-container {
+    /* display: none !important; */
+  }
+}

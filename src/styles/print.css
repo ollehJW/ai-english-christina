@@ -1,0 +1,110 @@
+@media print {
+  @page {
+    @bottom-right {
+      content: "with Christina♥";
+      font-size: 10pt;
+      font-weight: bold;
+    }
+
+    size: A4;
+    margin-left: 0.8cm;
+    margin-right: 0.8cm;
+    margin-top: 0.8cm; /* 헤더 가리기 */
+    margin-bottom: 2cm; /* 푸터 가리기 */
+  }
+
+  body {
+    margin: 0 !important;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .w-full.h-screen.overflow-auto {
+    height: auto !important;
+    overflow: visible !important;
+  }
+
+  .sentence-container {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* 프린트 시 숨길 요소들 */
+  .sticky-container,
+  .fixed {
+    display: none !important;
+  }
+
+  /* 프린트 시 여백 조정 */
+  .w-\[636px\] {
+    padding-top: 0 !important;
+    width: 100% !important;
+  }
+
+  /* 오른쪽 여백 컬럼 숨김 (인쇄 시 logic flow는 문장 아래에 표시) */
+  .logic-flow-spacer {
+    display: none !important;
+  }
+
+  /* Logic flow: B/U 버튼, +/- 컨트롤 숨김 */
+  .logic-flow-buttons,
+  .logic-flow-controls {
+    display: none !important;
+  }
+
+  /* Logic flow 컨테이너: 인쇄 시 absolute → static으로 변경하여 내용 전체 표시 */
+  .logic-flow-container {
+    position: static !important;
+    width: auto !important;
+    margin-left: 0 !important;
+    margin-top: 4px !important;
+    padding-left: 8px !important;
+    border-left: 2px solid #ccc !important;
+  }
+
+  /* Logic flow editor: 프린트 시 숨김 (print-text div로 대체) */
+  .logic-flow-editor {
+    display: none !important;
+  }
+
+  /* Logic flow 프린트 전용 div: 내용 전체를 div로 출력 */
+  .logic-flow-print-text {
+    display: block !important;
+  }
+
+  /* 스트라이크된 텍스트 프린트 시 숨김 */
+  .strikethrough-text {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    clip: rect(0 0 0 0) !important;
+    white-space: nowrap !important;
+    overflow: hidden !important;
+  }
+
+  /* Hide placeholders when printing */
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  input[type="tel"],
+  textarea {
+    color-adjust: exact;
+    -webkit-color-adjust: exact;
+  }
+
+  input[type="text"]::placeholder,
+  input[type="search"]::placeholder,
+  input[type="email"]::placeholder,
+  input[type="password"]::placeholder,
+  input[type="number"]::placeholder,
+  input[type="tel"]::placeholder,
+  textarea::placeholder {
+    color: transparent !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+}

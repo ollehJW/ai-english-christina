@@ -1,0 +1,115 @@
+{
+  "tasks": [
+    {
+      "taskName": "과업1",
+      "type": "주제 선정",
+      "question": "다음 글의 주제로 가장 적절한 것을 고르시오.",
+      "options": [
+        "① The universal shift from film to digital tape production in commercial advertising",
+        "② The enduring preference for film in certain productions and the importance of lenses in shaping image quality",
+        "③ The rise of computer‒generated imagery as the sole factor influencing visual aesthetics",
+        "④ The nationwide decline of high‒budget advertising campaigns filmed on celluloid",
+        "⑤ The dominance of digital editing software over traditional camera techniques in modern media"
+      ],
+      "answer": "② The enduring preference for film in certain productions and the importance of lenses in shaping image quality"
+    },
+    {
+      "taskName": "과업2",
+      "type": "제목 문제",
+      "question": "다음 글의 제목으로 가장 적합한 것을 고르시오.",
+      "options": [
+        "① Digital Tape: Displacing Film in Every Aspect of Modern Production",
+        "② Why High‒End Commercials No Longer Need Celluloid",
+        "③ Film’s Continued Relevance in a Digital Era and the Decisive Power of Lenses",
+        "④ The Unquestioned Supremacy of Digital Editing in Television Broadcasting",
+        "⑤ Camera Filters and Automated Software: The Only Factors That Shape Visual Quality"
+      ],
+      "answer": "③ Film’s Continued Relevance in a Digital Era and the Decisive Power of Lenses"
+    },
+    {
+      "taskName": "과업3",
+      "type": "요약문 작성",
+      "output": [
+        "1. Film has been preferred in certain productions because it is considered superior for its nuanced visual quality.",
+        "2. There are producers who believe that celluloid offers a richer aesthetic than digital formats.",
+        "3. Having been captured on film, commercials not only achieve a glossy look but also require a digital transfer.",
+        "4. No matter what medium is chosen, the lens influences and transforms the final image.",
+        "5. Rarely do experts neglect the fact that lenses shape the 'look' more than the recording method.",
+        "6. High-end advertisers spend significant budgets shooting on celluloid, which they later convert to digital tape for editing.",
+        "7. It is crucial for directors to consider how vital lenses are when planning a production.",
+        "8. Producers who once used only digital have become more open to film for high-quality campaigns.",
+        "9. Not ignoring budget constraints, many production teams weigh lens options carefully and still favor celluloid for special projects.",
+        "10. Having transferred the footage, editors find the visual outcome impressive due to the superior film texture."
+      ]
+    },
+    {
+      "taskName": "과업4",
+      "type": "옳지 않은 것 찾기",
+      "question": "다음 글에 대한 예시로 옳지 않은 것은? (2.88점)",
+      "options": [
+        "① Marie decided to shoot her luxury perfume ad on celluloid, believing that the film look offered richer colors. After capturing the footage on film, she converted it to digital tape for editing, preserving the nuanced visual appeal throughout the final product.",
+        "② Jacob directed a national beverage commercial with high production values. He insisted on using film to achieve a glossy appearance, yet the completed reels were ultimately transferred to a digital format for more efficient post-production workflows and broader distribution.",
+        "③ Several industry veterans argue that lens selection influences the visual style more than the recording medium. Even when shooting digitally, they rely on specific lenses to replicate the nuanced depth often associated with traditional celluloid captures.",
+        "④ Nationwide advertising campaigns still often embrace film, particularly for products requiring a premium brand image. This approach leverages the distinct tonal range of film stock before everything is digitally processed for final editing and widespread broadcasting.",
+        "⑤ Boris concluded that digital tape fully surpassed celluloid, so no producers would ever choose film for high-end ads. He maintained that cameras alone determined the outcome, making lens usage practically irrelevant."
+      ],
+      "answer": "⑤ Boris concluded that digital tape fully surpassed celluloid..."
+    },
+    {
+      "taskName": "과업5",
+      "type": "내용과 일치하지 않는 것 찾기",
+      "question": "다음 글의 내용과 일치하지 않는 것은? (2.5점)",
+      "options": [
+        "① Digital tape production has experienced rapid growth, yet certain industries persist in using film to capture images because of its distinctive visual richness.",
+        "② Footage originally shot on celluloid often undergoes a conversion process into digital tape, ensuring that editing can be handled with contemporary post-production technology.",
+        "③ High-end commercials promoting various products nationwide are frequently filmed on celluloid to maintain a glossy appearance and capture subtle nuances.",
+        "④ Television producers commonly agree that lens usage exerts a greater impact on a project's final look than whether it is recorded digitally or on film.",
+        "⑤ Major national advertising campaigns rarely rely on film anymore, claiming that its visual quality fails to surpass contemporary digital standards."
+      ],
+      "answer": "⑤ Major national advertising campaigns rarely rely on film anymore..."
+    },
+    {
+      "taskName": "과업6",
+      "type": "내용과 일치하지 않는 것 모두 고르기",
+      "question": "다음 글의 내용과 일치하지 않는 것을 모두 고르시오. (2.6점)",
+      "options": [
+        "① Digital tape has progressed swiftly, yet certain production sectors remain loyal to film because they find the celluloid aesthetic consistently superior in rendering finer image details.",
+        "② Advertising teams producing upscale commercials often shoot on film, transferring their footage afterward into a digital format for editing and distribution on modern broadcasting platforms.",
+        "③ Once footage is captured on film, producers never convert it to digital tape, believing that post-production technology must strictly operate on celluloid reels.",
+        "④ Many television producers affirm that lens selection, rather than the digital-or-film debate, is the principal determinant of an advertisement’s overall visual appeal.",
+        "⑤ National campaigns exclusively rely on digital technology, arguing that film has fallen out of favor due to limited visual advantages and higher costs."
+      ],
+      "answers": [
+        "③ Once footage is captured on film, producers never convert it...",
+        "⑤ National campaigns exclusively rely on digital technology..."
+      ]
+    },
+    {
+      "taskName": "과업7",
+      "type": "추론 문제",
+      "question": "다음 글에서 추론할 수 있는 내용으로 옳은 것은? (2.6점)",
+      "options": [
+        "① Because producers believe lens choice fundamentally shapes visual outcomes, film’s future viability in high-end commercials may persist, even if digital tape technologies continue to advance in speed and accessibility.",
+        "② Television producers have started phasing out the use of film entirely, asserting that digital mediums always outperform celluloid in terms of clarity, depth, and adaptability for commercials.",
+        "③ The text strongly indicates that low-budget local advertisements outnumber high-end national campaigns in employing costly film-based production to achieve a glossy, artistic style.",
+        "④ Camera lenses are irrelevant to aesthetic distinctions, and the real decision lies in whether producers can afford the labor-intensive process of transferring footage from celluloid to digital tape.",
+        "⑤ Since the film look provides no noticeable advantage, most advertisers willingly sacrifice traditional celluloid methods to streamline editing and post-production workflows with purely digital systems."
+      ],
+      "answer": "① Because producers believe lens choice fundamentally shapes visual outcomes..."
+    },
+    {
+      "taskName": "과업8",
+      "type": "빈칸 채우기",
+      "question": "다음 빈칸에 들어갈 말로 가장 적절한 것은? (3점)",
+      "textWithBlank": "Nonetheless, television producers have widely accepted that it is [빈칸] that more fully determines the 'look' of any picture than whether it is recorded digitally or on celluloid.",
+      "options": [
+        "① Libraries of visual filters automatically applied during the editing stage, introducing varied color grading and dynamic range enhancements to shape the overall appearance.",
+        "② The meticulous coordination of lighting and stage design, ensuring every frame reflects a consistent thematic palette that aligns with the director’s intended narrative vision.",
+        "③ The deliberate choice and manipulation of camera lenses, enabling creators to refine focal depth, color tones, and overall clarity in ways that surpass mere digital or film-based recording methods.",
+        "④ A fully automated color-correction pipeline, relying on sophisticated software algorithms to produce an identical visual style regardless of the camera used or the environment filmed.",
+        "⑤ The inclusion of high-resolution film stock that replicates vintage celluloid appearances, dismissing the significance of lens configurations or technical considerations in shaping the final aesthetic result."
+      ],
+      "answer": "③ The deliberate choice and manipulation of camera lenses..."
+    }
+  ]
+}

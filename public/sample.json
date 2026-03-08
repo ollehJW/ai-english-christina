@@ -1,0 +1,21 @@
+{
+  "matching": [
+    {
+      "english": "The quick brown fox jumps over the lazy dog",
+      "korean": "빠른 갈색 여우가 게으른 개를 뛰어넘었다",
+      "analysis": {
+        "structure": [
+          { "key": "quick", "value": "M" },
+          { "key": "brown", "value": "M" },
+          { "key": "fox", "value": "S" },
+          { "key": "jumps", "value": "V" },
+          { "key": "dog", "value": "O" }
+        ],
+        "notablePoints": [
+          "현재시제",
+          { "key": "jumps", "value": "3인칭 단수" }
+        ]
+      }
+    }
+  ]
+}
