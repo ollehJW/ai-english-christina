@@ -2021,12 +2021,13 @@ function JSONRenderer() {
                           }}
                           className="px-1 py-0.5 text-xs bg-blue-500 text-white rounded"
                         >
-                          ???                        </button>
+                          저장
+                        </button>
                         <button
                           onClick={() => setEditingGrammarId(null)}
                           className="px-1 py-0.5 text-xs bg-gray-400 text-white rounded"
                         >
-                          痍⑥냼
+                          취소
                         </button>
                       </div>
                     ) : (
@@ -2056,18 +2057,20 @@ function JSONRenderer() {
                                 setEditingGrammarText(item.formula);
                               }}
                               className="px-1 py-0.5 text-xs bg-gray-100 text-gray-600 rounded hover:bg-gray-200 flex-shrink-0"
-                              title="?몄쭛"
+                              title="수정"
                             >
-                              ??                            </button>
+                              ✏️
+                            </button>
                             <button
                               onClick={(e) => {
                                 e.stopPropagation();
                                 deleteFormula(item.id);
                               }}
                               className="px-1 py-0.5 text-xs bg-red-100 text-red-600 rounded hover:bg-red-200 flex-shrink-0"
-                              title="??젣"
+                              title="삭제"
                             >
-                              ??                            </button>
+                              ❌
+                            </button>
                           </>
                         )}
                       </div>
@@ -2103,7 +2106,7 @@ function JSONRenderer() {
                 }}
               >
                 <div className="drag-handle-icon">≡</div>
-                <div className="drag-handle-text">?쒕옒洹명븯???대룞</div>
+                <div className="drag-handle-text">드래그하여 이동</div>
               </div>
               <div className="context-menu-tabs">
                 <button
@@ -2166,7 +2169,7 @@ function JSONRenderer() {
                     type="submit"
                     className="px-3 py-1 text-sm bg-blue-500 text-white rounded hover:bg-blue-600"
                   >
-                    異붽?
+                    추가
                   </button>
                 </div>
               </form>
@@ -2176,7 +2179,7 @@ function JSONRenderer() {
                 className="context-menu-important-btn bg-yellow-400 text-yellow-900 hover:bg-yellow-500 px-3 py-1 rounded text-sm font-semibold mb-2 w-full transition-colors duration-200"
                 onClick={handleAddImportant}
               >
-                ?낆쨷??異붽??섍린
+                ★중요 추가하기
               </button>
 
               {contextMenuState.type === "grammar" ? (
@@ -2234,12 +2237,13 @@ function JSONRenderer() {
                               }}
                               className="px-1 py-0.5 text-xs bg-blue-500 text-white rounded"
                             >
-                              ???                            </button>
+                              저장
+                            </button>
                             <button
                               onClick={() => setEditingGrammarId(null)}
                               className="px-1 py-0.5 text-xs bg-gray-400 text-white rounded"
                             >
-                              痍⑥냼
+                              취소
                             </button>
                           </div>
                         ) : (
@@ -2273,18 +2277,20 @@ function JSONRenderer() {
                                     setEditingGrammarText(item.formula);
                                   }}
                                   className="px-1 py-0.5 text-xs bg-gray-100 text-gray-600 rounded hover:bg-gray-200 flex-shrink-0"
-                                  title="?몄쭛"
+                                  title="수정"
                                 >
-                                  ??                                </button>
+                                  ✏️
+                                </button>
                                 <button
                                   onClick={(e) => {
                                     e.stopPropagation();
                                     deleteFormula(item.id);
                                   }}
                                   className="px-1 py-0.5 text-xs bg-red-100 text-red-600 rounded hover:bg-red-200 flex-shrink-0"
-                                  title="??젣"
+                                  title="삭제"
                                 >
-                                  ??                                </button>
+                                  ❌
+                                </button>
                               </>
                             )}
                           </div>
@@ -2319,7 +2325,8 @@ function JSONRenderer() {
                     <>
                       <div className="mb-4">
                         <div className="font-semibold text-sm mb-2 text-blue-600">
-                          ?좎쓽??                        </div>
+                          유의어
+                        </div>
                         <form
                           onSubmit={async (e) => {
                             e.preventDefault();
@@ -2339,7 +2346,7 @@ function JSONRenderer() {
                               type="submit"
                               className="px-2 py-1 text-xs bg-blue-500 text-white rounded hover:bg-blue-600 whitespace-nowrap"
                             >
-                              DB+?붾㈃異붽?
+                              DB+화면추가
                             </button>
                           </div>
                         </form>
@@ -2347,7 +2354,8 @@ function JSONRenderer() {
                           <div className="mt-2">
                             <div className="flex items-center gap-1 mb-1">
                               <div className="text-xs text-gray-500">
-                                寃?됰맂 ?좎쓽??                              </div>
+                                검색된 유의어
+                              </div>
                               <input
                                 type="text"
                                 value={synonymFilter}
@@ -2363,7 +2371,8 @@ function JSONRenderer() {
                                   onClick={() => setSynonymFilter("")}
                                   className="text-xs text-gray-400 hover:text-gray-600 flex-shrink-0"
                                 >
-                                  ??                                </button>
+                                  ❌
+                                </button>
                               )}
                             </div>
                             {vocabularyResults
@@ -2411,14 +2420,15 @@ function JSONRenderer() {
                                         }
                                         className="px-1 py-0.5 text-xs bg-blue-500 text-white rounded"
                                       >
-                                        ???                                      </button>
+                                        저장
+                                      </button>
                                       <button
                                         onClick={() =>
                                           setEditingSynonymId(null)
                                         }
                                         className="px-1 py-0.5 text-xs bg-gray-400 text-white rounded"
                                       >
-                                        痍⑥냼
+                                        취소
                                       </button>
                                     </>
                                   ) : (
@@ -2442,17 +2452,19 @@ function JSONRenderer() {
                                           );
                                         }}
                                         className="px-1 py-0.5 text-xs bg-gray-100 text-gray-600 rounded hover:bg-gray-200 flex-shrink-0"
-                                        title="?몄쭛"
+                                        title="수정"
                                       >
-                                        ??                                      </button>
+                                        ✏️
+                                      </button>
                                       <button
                                         onClick={() =>
                                           handleDeleteSynonymFromDB(result.id!)
                                         }
                                         className="px-1 py-0.5 text-xs bg-red-100 text-red-600 rounded hover:bg-red-200 flex-shrink-0"
-                                        title="DB?먯꽌 ??젣"
+                                        title="DB에서 삭제"
                                       >
-                                        ??                                      </button>
+                                        ❌
+                                      </button>
                                     </>
                                   )}
                                 </div>
@@ -2463,7 +2475,8 @@ function JSONRenderer() {
 
                       <div>
                         <div className="font-semibold text-sm mb-2 text-red-600">
-                          諛섏쓽??                        </div>
+                          반의어
+                        </div>
                         <form
                           onSubmit={async (e) => {
                             e.preventDefault();
@@ -2483,7 +2496,7 @@ function JSONRenderer() {
                               type="submit"
                               className="px-2 py-1 text-xs bg-red-500 text-white rounded hover:bg-red-600 whitespace-nowrap"
                             >
-                              DB+?붾㈃異붽?
+                              DB+화면추가
                             </button>
                           </div>
                         </form>
@@ -2491,7 +2504,8 @@ function JSONRenderer() {
                           <div className="mt-2">
                             <div className="flex items-center gap-1 mb-1">
                               <div className="text-xs text-gray-500">
-                                寃?됰맂 諛섏쓽??                              </div>
+                                검색된 반의어
+                              </div>
                               <input
                                 type="text"
                                 value={antonymFilter}
@@ -2507,7 +2521,8 @@ function JSONRenderer() {
                                   onClick={() => setAntonymFilter("")}
                                   className="text-xs text-gray-400 hover:text-gray-600 flex-shrink-0"
                                 >
-                                  ??                                </button>
+                                  ❌
+                                </button>
                               )}
                             </div>
                             {antonyms
@@ -2555,14 +2570,15 @@ function JSONRenderer() {
                                         }
                                         className="px-1 py-0.5 text-xs bg-red-500 text-white rounded"
                                       >
-                                        ???                                      </button>
+                                        저장
+                                      </button>
                                       <button
                                         onClick={() =>
                                           setEditingAntonymId(null)
                                         }
                                         className="px-1 py-0.5 text-xs bg-gray-400 text-white rounded"
                                       >
-                                        痍⑥냼
+                                        취소
                                       </button>
                                     </>
                                   ) : (
@@ -2586,17 +2602,19 @@ function JSONRenderer() {
                                           );
                                         }}
                                         className="px-1 py-0.5 text-xs bg-gray-100 text-gray-600 rounded hover:bg-gray-200 flex-shrink-0"
-                                        title="?몄쭛"
+                                        title="수정"
                                       >
-                                        ??                                      </button>
+                                        ✏️
+                                      </button>
                                       <button
                                         onClick={() =>
                                           handleDeleteAntonymFromDB(result.id!)
                                         }
                                         className="px-1 py-0.5 text-xs bg-red-100 text-red-600 rounded hover:bg-red-200 flex-shrink-0"
-                                        title="DB?먯꽌 ??젣"
+                                        title="DB에서 삭제"
                                       >
-                                        ??                                      </button>
+                                        ❌
+                                      </button>
                                     </>
                                   )}
                                 </div>
